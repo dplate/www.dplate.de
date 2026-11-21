@@ -40,11 +40,6 @@
     "name": "Ebnit"
   },
   {
-    "destination": "schwarzwald",
-    "name": "Schwarzwald",
-    "skiTeaser": true
-  },
-  {
     "destination": "flumserberg",
     "name": "Flumserberg"
   },
@@ -91,10 +86,6 @@
     "name": "Malbun"
   },
   {
-    "destination": "montafon",
-    "name": "Silvretta-Montafon"
-  },
-  {
     "destination": "obersaxen",
     "name": "Obersaxen-Mundaun"
   },
@@ -121,8 +112,17 @@
     "name": "Savognin"
   },
   {
+    "destination": "schwarzwald",
+    "name": "Schwarzwald",
+    "skiTeaser": true
+  },
+  {
     "destination": "serfaus-fiss-ladis",
     "name": "Serfaus-Fiss-Ladis"
+  },
+  {
+    "destination": "montafon",
+    "name": "Silvretta-Montafon"
   },
   {
     "destination": "titlis",
