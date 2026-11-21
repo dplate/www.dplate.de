@@ -39,7 +39,7 @@ import {
 window.CESIUM_BASE_URL = '/Cesium/';
 
 Ion.defaultAccessToken =
-  'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiIwZWE0NjYxMC0yY2Y1LTRmZmItODI1My1iMmRiYTU4NTMyYzEiLCJpZCI6MTgxMSwiYXNzZXRzIjpbMiwxXSwiaWF0IjoxNTMwMjA0NDI1fQ.OnhSNAVYfbQ2mBqo9QXF_-VSo_UIPt2Hw1FgvSID1Nk';
+  'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub25jZSI6IjhnNk5HYmR1dUstYVpnTk4iLCJqdGkiOiIwZWE0NjYxMC0yY2Y1LTRmZmItODI1My1iMmRiYTU4NTMyYzEiLCJpZCI6MTgxMSwic3ViIjoiZFBSb2dlcldpbGNvIiwiaXNzIjoiaHR0cHM6Ly9hcGkuY2VzaXVtLmNvbSIsImF1ZCI6Ind3dy5kcGxhdGUuZGUiLCJpYXQiOjE3OTUyNzg5MTh9.ypzkJIfFr2t-WTItwtuosxWTbT0GtGNYJ7NX3qwu1-A';
 
 const cameraDistance = 500;
 
@@ -141,7 +141,7 @@ const setupViewer = async (trackData, hideSwissTopo, baseLayerProvider) => {
   viewer.scene.globe.depthTestAgainstTerrain = true;
   viewer.scene.globe.tileCacheSize = 10000;
   viewer.scene.globe.cartographicLimitRectangle = createGlobeRectangle(trackData.positions);
-  viewer.scene.globe.enableLighting = true;
+  viewer.scene.globe.enableLighting = false;
   viewer.scene._renderError.raiseEvent = (_scene, error) => {
     console.error(error);
   };
@@ -200,7 +200,7 @@ const createHdRectangle = (positions) => {
 };
 
 const createBaseLayerProvider = async (reduceDetail) => {
-  const useBing = false;
+  const useBing = true;
   if (useBing) {
     return IonImageryProvider.fromAssetId(2);
   }
