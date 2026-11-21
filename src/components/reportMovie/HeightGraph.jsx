@@ -71,9 +71,9 @@ const extractTrackData = (track) => {
     heightGaps: getHeightGaps(track.maxHeight - track.minHeight),
     distanceGaps: getDistanceGaps(track.maxDistance)
   };
-  track.points.forEach((point) => {
+  track.points.forEach((point, index) => {
     const lastHeight = trackData.points[trackData.points.length - 1]?.height;
-    if (!lastHeight || Math.abs(point.height - lastHeight) > 5) {
+    if (!lastHeight || Math.abs(point.height - lastHeight) > 5 || index === track.points.length - 1) {
       trackData.points.push({
         timestamp: point.timestamp,
         distance: point.distance,
