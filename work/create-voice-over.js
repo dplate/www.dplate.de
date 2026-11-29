@@ -3,8 +3,8 @@ import jsonfile from 'jsonfile';
 import fs from 'fs';
 
 const projectPath = 'C:/Users/Roger/web/Dp4';
-const destination = 'schwarzwald';
-const reportDate = '20221009';
+const destination = 'montafon';
+const reportDate = '20221016';
 
 const client = new textToSpeech.TextToSpeechClient();
 
