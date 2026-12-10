@@ -3,12 +3,20 @@ import jsonfile from 'jsonfile';
 import fs from 'fs';
 
 const projectPath = 'C:/Users/Roger/web/Dp4';
-const destination = 'montafon';
-const reportDate = '20221016';
+const destination = 'toggenburg';
+const reportDate = '20221106';
 
 const client = new textToSpeech.TextToSpeechClient();
 
 const pronunciations = [
+  {
+    regex: /(trampelpfad)/gi,
+    replace: 'trampel-pfad'
+  },
+  {
+    regex: /(under)/gi,
+    replace: 'unter'
+  },
   {
     regex: /(tamons)/gi,
     replace: 'ta-mons'
@@ -362,7 +370,11 @@ const pronunciations = [
     ipa: 'ˈʃpiːçɐ'
   },
   {
-    regex: /(Hinweg)/g,
+    regex: /(Hinwegs)/g,
+    ipa: 'ˈhɪnveks'
+  },
+  {
+    regex: /(Hinweg[^s])/g,
     ipa: 'ˈhɪnvek'
   },
   {
