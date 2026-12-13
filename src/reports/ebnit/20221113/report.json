@@ -1,9 +1,11 @@
 {
   "destination": "ebnit",
   "date": "20221113",
+  "datePublished": "2022-11-14T12:00:00+01:00",
+  "dateModified": "2026-12-13T17:00:00+01:00",
   "type": "hike",
   "track": true,
-  "detailMap": "austria",
+  "detailMap": null,
   "shortTitle": "Hohe Kugel",
   "title": "Viktorsberg - Hohe Kugel",
   "title3d": {
@@ -13,8 +15,8 @@
     "width": 1920,
     "height": 487
   },
-  "movie": "ljKCQzZkShM",
-  "intro": "Um dem penetranten Nebel zu entkommen, ging es an diesem Novembersonntag in die Berge. Ziel sollte die 1600m hohe Hohe Kugel werden, die damit gerade noch unter der Schneegrenze lag.<br />Mein Auto stellte ich gegen 9:00 auf einem der letzten freien (offiziellen) Parkplätze am Kloster Viktorsberg ab.",
+  "movie": "Z92G8HxH5mA",
+  "intro": "Um dem penetranten Nebel zu entkommen, ging es an diesem Novembersonntag in die Berge. Ziel sollte die 1600m hohe Hohe Kugel werden, die damit gerade noch unter der Schneegrenze lag.<br />Mein Auto stellte ich gegen 9:00 auf einem der letzten freien offiziellen Parkplätze am Kloster Viktorsberg ab.",
   "landmarks": [
     {
       "photos": [
@@ -45,7 +47,7 @@
           "height": 849
         }
       ],
-      "text": "...und wie bestellt strahlte darüber die Sonne und die Luft war vollkommen klar. Entlang der sehr scharfen Nebelgrenze konnte man über das Rheintal blicken."
+      "text": "... und wie bestellt strahlte darüber die Sonne und die Luft war vollkommen klar. Entlang der sehr scharfen Nebelgrenze konnte man über das Rheintal blicken."
     },
     {
       "photos": [
@@ -57,7 +59,7 @@
           "height": 1080
         }
       ],
-      "text": "Die Spitze eine Krans ragte gerade aus dem Nebel."
+      "text": "Die Spitze eines Krans ragte gerade so aus dem Nebel."
     },
     {
       "photos": [
@@ -189,7 +191,7 @@
           "height": 804
         }
       ],
-      "text": "Das Gipfelkreuz des First steht gar nicht auf dem Gipfel des Firsts, sondern auf eine Bergnase etwas darunter. Hier der Blick zurück, während ich ich schon auf dem Weg zum richtigen höchsten Punkt bin. Wie man sieht gab es hier auf dem Nordhang noch etwas Schnee."
+      "text": "Das Gipfelkreuz des First steht gar nicht auf dem Gipfel des Firsts, sondern auf einer Bergnase etwas darunter. Hier der Blick zurück, während ich ich schon auf dem Weg zum richtigen höchsten Punkt bin. Wie man sieht gab es hier auf dem Nordhang noch etwas Schnee."
     },
     {
       "photos": [
@@ -386,5 +388,5 @@
       "text": "Kurz vor dem Auto war der Nebel dann extrem dicht und man konnte kaum den Weg sehen. Außerdem wurde es frostig kalt. Zurück am Parkplatz war ich gegen 16:30."
     }
   ],
-  "outro": "Fazit: Schöne Wanderung auf die Hohe Kugel bei wunderbarem Herbstwetter. Eine wirkliche Rundtour mit der Hohen Kugel ist etwas schwierig, d.h. man muss meisten ein Teil des Wegs doppelt gehen. Gebraucht habe ich für die 15,5km und 1000 Höhenmeter 7,5h Stunden. Mit weniger Pausen geht das natürlich auch schneller. Wer es weniger lang haben will, kann auch von Fraxern oder Ebnit starten."
+  "outro": "Fazit: Schöne Wanderung auf die Hohe Kugel bei wunderbarem Herbstwetter. Eine wirkliche Rundtour mit der Hohen Kugel ist etwas schwierig, d.h. man muss meistens einen Teil des Wegs doppelt gehen. Gebraucht habe ich für die 15,5km und 1000 Höhenmeter 7,5h. Mit weniger Pausen geht das natürlich auch schneller. Wer es weniger lang haben will, kann auch von Fraxern oder Ebnit starten."
 }
