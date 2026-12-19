@@ -7,8 +7,8 @@ const PageDrawAMountain = () => {
       <div className={cardStyle}>
         <h1>Draw-A-Mountain</h1>
         <p>
-          Mit Draw-A-Mountain kannst du mit ein paar wenigen Schritten einen Berg erzeugen und ihn dann beobachten.
-          Als erstes wird der Grat gezeichnet, dann ein Gipfelkreuz, eine Seilbahn, ein Gasthaus und ein Grillplatz
+          Mit Draw-A-Mountain kannst du mit ein paar wenigen Schritten einen Berg erzeugen und ihn dann beobachten. Als
+          erstes wird der Grat gezeichnet, dann ein Gipfelkreuz, eine Seilbahn, ein Gasthaus und ein Grillplatz
           erstellt. Anschließend verbindest du alles mit Spazier- und Wanderwegen, sowie Kletterrouten. Zum Schluss
           kommen Wanderer auf deinen Berg und erkunden alles. Dabei kannst du sie auch ganz Nah verfolgen.
         </p>
@@ -38,7 +38,7 @@ const PageDrawAMountain = () => {
         </p>
         <h2>Web-App</h2>
         <p>
-          <a href="https://www.draw-a-mountain.com">Draw-A-Mountain.com</a>
+          <a href="https://draw-a-mountain.dplate.de">draw-a-mountain.dplate.de</a>
         </p>
         <h2>Sourcecode</h2>
         <p>
