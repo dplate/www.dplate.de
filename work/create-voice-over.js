@@ -3,12 +3,16 @@ import jsonfile from 'jsonfile';
 import fs from 'fs';
 
 const projectPath = 'C:/Users/Roger/web/Dp4';
-const destination = 'ebnit';
-const reportDate = '20221113';
+const destination = 'toggenburg';
+const reportDate = '20230101';
 
 const client = new textToSpeech.TextToSpeechClient();
 
 const pronunciations = [
+  {
+    regex: /(Chüeboden)/gi,
+    replace: 'Kühboden'
+  },
   {
     regex: /(almeinalpe)/gi,
     replace: 'al-mein-alpe'

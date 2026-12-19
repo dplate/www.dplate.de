@@ -1,6 +1,8 @@
 {
   "destination": "toggenburg",
   "date": "20230101",
+  "datePublished": "2023-01-02T12:00:00+01:00",
+  "dateModified": "2026-12-19T17:00:00+01:00",
   "type": "hike",
   "track": true,
   "detailMap": "swiss",
@@ -13,7 +15,7 @@
     "width": 1920,
     "height": 599
   },
-  "movie": "M0gKDIeATYI",
+  "movie": "YWM3M27HpVU",
   "intro": "Eigentlich fahre ich an Neujahr gerne zum Skifahren, aber da die Schneelage eher bescheiden war und hohe Temperaturen angesagt waren, unternahm ich stattdessen eine Wanderung. Ich suchte mir einen Abschnitt des Toggenburger Höhenwegs aus, genauer vom knapp 800m hohen Rickenpass über den Regelstein zum 1440m hohen Tanzboden.",
   "landmarks": [
     {
@@ -26,7 +28,7 @@
           "height": 1080
         }
       ],
-      "text": "Nachdem ich mein Auto gegen 8:30 auf dem Wanderparkplatz Eich (etwas südlich von Ricken) abstellte, wählte ich für den Aufstieg auf den Regelstein die, mit 1:45h ausgewiesene, kürzeste Variante.<br />Diese ging zuerst nur leicht ansteigend (und recht langweilig) auf einem geschotterten Forstweg den Hang hinauf. Also einziges Fotomotiv musste dieser kleine Bach herhalten. "
+      "text": "Nachdem ich mein Auto gegen 8:30 auf dem etwas südlich von Ricken gelegenem Wanderparkplatz Eich abstellte, wählte ich für den Aufstieg auf den Regelstein die mit knapp 2h ausgewiesene kürzeste Variante.<br />Diese ging zuerst nur leicht ansteigend und recht langweilig auf einem geschotterten Forstweg den Hang hinauf. Als einziges Fotomotiv musste dieser kleine Bach herhalten. "
     },
     {
       "photos": [
@@ -38,7 +40,7 @@
           "height": 1080
         }
       ],
-      "text": "Nach rund 20min hörte die Fahrstraße auf und der Weg ging den Hang nun direkt bergauf, zum Teil - wie hier - über viele Wurzeln. Jetzt wurde mir auch warm genug, dass ich die Jacke wegpacken konnte und den Rest des Tages im T-Shirt und kurzen Hosen unterwegs war (und ja, es war der 1. Januar)."
+      "text": "Nach rund 20min hörte die Fahrstraße auf und der Weg ging den Hang nun direkt bergauf, zum Teil wie hier über viele Wurzeln. Jetzt wurde mir auch warm genug, dass ich die Jacke wegpacken konnte und den Rest des Tages im T-Shirt und kurzen Hosen unterwegs war. Und ja, es war der 1. Januar."
     },
     {
       "photos": [
@@ -100,7 +102,7 @@
           "height": 1080
         }
       ],
-      "text": "Dann führte der Weg durch einen schönen lichten Wald, in dem sich Waldarbeiter mit vielen kleine Holzfiguren verewigt haben."
+      "text": "Dann führte der Weg durch einen schönen lichten Wald, in dem sich Waldarbeiter mit vielen kleinen Holzfiguren verewigt haben."
     },
     {
       "photos": [
@@ -287,7 +289,7 @@
           "height": 1080
         }
       ],
-      "text": "Um den Aufstieg nicht in einem Stück bewältigen zu müssen, ging hier hier erst mal quer zur Alp Breitenau - wirklicher Grund war mehr Abwechslung."
+      "text": "Um den Aufstieg nicht in einem Stück bewältigen zu müssen, ging ich hier erst mal quer zur Alp Breitenau. Der wirkliche Grund war mehr Abwechslung."
     },
     {
       "photos": [
@@ -347,7 +349,7 @@
           "height": 1080
         }
       ],
-      "text": "Machmal war der Weg ziemlich matschig, aber in den wirklich sumpfigen Abschnitten war er, wie hier, komfortabel befestigt."
+      "text": "Manchmal war der Weg ziemlich matschig, aber in den wirklich sumpfigen Abschnitten war er, wie hier, komfortabel befestigt."
     },
     {
       "photos": [
@@ -422,5 +424,5 @@
       "text": "Meinen Parkplatz Eich erreichte ich um 15:30. Mein Auto hatte inzwischen einige Freunde gefunden."
     }
   ],
-  "outro": "Fazit: Absolut harmlose Wanderung auf dem Toggenburger Höhenweg auf meist schönen Wanderwegen. Mit 20km Länge und 7h war es doch ordentlich lang, aber mit 1000m rauf und runter waren es nicht viele Höhenmeter. Dass das (hoffentlich) keine normalen Bedingungen für den Neujahrstag waren, brauche ich hoffentlich nicht zu erwähnen. Aber auch mit etwas Schnee könnte man den Weg problemlos gehen."
+  "outro": "Fazit: Absolut harmlose Wanderung auf dem Toggenburger Höhenweg auf meist schönen Wanderwegen. Mit 20km Länge und 7h war es doch ordentlich lang, aber mit 1000m rauf und runter waren es nicht viele Höhenmeter. Dass das keine normalen Bedingungen für den Neujahrstag waren, brauche ich hoffentlich nicht zu erwähnen. Aber auch mit etwas Schnee könnte man den Weg problemlos gehen."
 }
